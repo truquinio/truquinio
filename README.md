@@ -33,17 +33,16 @@ Antes de elegir una tecnología intento entender el problema: **qué se puede si
 
 ## 🚀 Proyectos destacados
 
-Proyectos seleccionados para mostrar distintas áreas de trabajo. **Sin capturas gigantes ni demos presentadas como productos de producción.** Cada enlace permite consultar el alcance y las limitaciones reales.
+Proyectos seleccionados para mostrar distintas áreas de trabajo. Cada enlace permite consultar el alcance y las limitaciones reales.
 
 | Proyecto | Qué demuestra | Tecnologías principales |
 |:--|:--|:--|
-| 🏙️ [**UrbanEye · SIG Castelldefels**](https://github.com/truquinio/sig-castelldefels-pro-portfolio) · [Demo](https://sig-castelldefels-twin.onrender.com/) | Análisis territorial, parcelas, escenarios y visualización urbana 2D/3D | MapLibre · Cesium · FastAPI · PostGIS |
+| 🏙️ [**UrbanEye · SIG Castelldefels**](https://github.com/truquinio/sig-castelldefels-pro-portfolio) · [Aplicación](https://sig-castelldefels-digital.onrender.com/) | Análisis territorial, parcelas, escenarios y visualización urbana 2D/3D | MapLibre · Cesium · FastAPI · PostGIS |
 | 🗺️ [**SIG Actividades**](https://github.com/truquinio/sig-castelldefels) · [Visor](https://truquinio.github.io/sig-castelldefels/web/index.html) | Establecimientos observados mediante fuentes abiertas, filtros y GeoJSON | Leaflet · JavaScript · OSM · Overture |
 | 🖥️ [**Win11 Performance Control Center**](https://github.com/truquinio/win11-performance-control-center) · [Showcase](https://truquinio.github.io/win11-performance-control-center/) | Diagnóstico y mantenimiento controlado de Windows 11; edición pública de portfolio | C# · .NET · WPF · WebView2 |
 | 🛠️ [**Home Repair**](https://github.com/truquinio/home-repair) · [Demo](https://truquinio.github.io/home-repair/) | Plataforma de servicios del hogar con backend y demo independiente | Java · Spring Boot · MySQL |
 | 📧 [**Asistente de Emails con IA**](https://github.com/truquinio/Asistente-automatizado-de-Emails-con-IA) · [Demo](https://truquinio.github.io/Asistente-automatizado-de-Emails-con-IA/) | Clasificación IMAP y propuestas de respuesta asistidas por IA | Python · OpenAI API · JavaScript |
 | 🎮 [**CASTEFA Classic**](https://github.com/truquinio/GTA-Castefa) · [Jugar](https://truquinio.github.io/GTA-Castefa/) | Videojuego experimental 3D para navegador inspirado en Castelldefels | Three.js · HTML · JavaScript |
-| 📖 [**Mini Diccionario**](https://github.com/truquinio/clonWiki) | Consulta de definiciones multilingües desde Wiktionary | PHP · AJAX · Bootstrap |
 
 > [!NOTE]
 > Los proyectos territoriales son **independientes** y no representan sistemas oficiales del Ayuntamiento de Castelldefels. Algunos enlaces muestran demos visuales con datos simulados o versiones públicas limitadas; los README individuales detallan sus alcances.
